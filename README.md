@@ -1,7 +1,7 @@
 # Project Summary
 
 ## 1. Dataset Size
-The cleaned Titanic dataset contains 775 rows and 9 columns.
+The cleaned Titanic dataset contains 773 rows and 9 columns.
 
 ## 2. Removed Columns
 The following unnecessary columns were removed:
